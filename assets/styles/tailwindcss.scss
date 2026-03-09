@@ -1,0 +1,73 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+@layer base {
+  html {
+    font-size: 14px; /* 默认字体大小 */
+  }
+
+  /* 小屏幕手机 */
+  @screen xs {
+    html {
+      font-size: 10px;
+    }
+  }
+
+  /* 普通手机 */
+  @screen sm {
+    html {
+      font-size: 10px;
+    }
+  }
+
+  /* 平板 */
+  @screen md {
+    html {
+      font-size: 10px;
+    }
+  }
+
+  /* 小型笔记本 */
+  @screen lg {
+    html {
+      font-size: 14px;
+    }
+  }
+
+  /* 桌面设备 */
+  @screen xl {
+    html {
+      font-size: 16px;
+    }
+  }
+
+  /* 超大屏幕 */
+  @screen 2xl {
+    html {
+      font-size: 20px;
+    }
+  }
+
+  /* 全高清屏幕 */
+  @screen 3xl {
+    html {
+      font-size: 22px;
+    }
+  }
+
+  /* 2K 屏幕 */
+  @screen 4xl {
+    html {
+      font-size: 24px;
+    }
+  }
+
+  /* 4K 屏幕 */
+  @screen 5xl {
+    html {
+      font-size: 24px;
+    }
+  }
+}

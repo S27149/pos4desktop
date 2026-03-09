@@ -1,0 +1,6 @@
+// Mock SoldTypeEnum
+export enum SoldTypeEnum {
+  AVAILABLE = 'AVAILABLE',
+  SOLD_OUT = 'SOLD_OUT',
+  TEMPORARILY_UNAVAILABLE = 'TEMPORARILY_UNAVAILABLE',
+}

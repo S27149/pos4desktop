@@ -1,0 +1,29 @@
+.keyboard-item {
+  color: rgb(var(--primary-text-color));
+  font-weight: 500;
+  cursor: pointer;
+  user-select: none;
+}
+
+.keyboard-item::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-bottom: 1px solid #EAEAEA;
+  border-right: 1px solid #EAEAEA;
+}
+
+
+/* 移除每行最后一个按钮的右边距 */
+.keyboard-item:nth-child(3n)::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-bottom: 1px solid #EAEAEA;
+  border-right: none;
+}
+
+/* 最后一行的按钮没有底部边框 */
+.keyboard-item:nth-last-child(-n+3)::after {
+  border-bottom: none;
+}

@@ -1,0 +1,1 @@
+"use strict";(self.webpackChunk_nms_pos4desktop=self.webpackChunk_nms_pos4desktop||[]).push([[2803],{2803:function(t,e,n){n.r(e),n.d(e,{default:function(){return o}});n(44194);var s=n(64878),u=n(31549);function o(){var t=(0,s.useOutletContext)();return(0,u.jsx)(s.Outlet,{context:t})}}}]);

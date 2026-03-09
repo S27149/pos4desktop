@@ -1,0 +1,32 @@
+@import "../assets/styles/tailwindcss";
+@import "../assets/styles/custom-antd.scss";
+@import "../assets/styles/common-theme.scss";
+@import "../assets/styles/common.scss";
+
+#root {
+  background: #ffffff;
+}
+
+.ant-select-prefix {
+  width: 2.1rem;
+  padding-right: 0.5rem;
+  margin-right: 0.5rem !important;
+  border-right: 1px solid #cccccc;
+}
+
+
+svg {
+  display: block;
+}
+
+
+.bg-img {
+  position: absolute;
+  inset: 0;
+  z-index: -1;
+}
+
+
+.custom-ant-input > .ant-input::placeholder {
+  color: rgba(255, 255, 255, 0.5) !important;
+}
